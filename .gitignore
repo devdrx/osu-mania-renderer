@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Test results
+TestResults/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Output videos
+*.mp4
+*.avi
+*.mkv
+*.webm
+
+# Temporary files
+*.tmp
+*.temp
